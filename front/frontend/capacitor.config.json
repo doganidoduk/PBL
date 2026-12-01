@@ -1,0 +1,23 @@
+{
+  "appId": "kr.neighborhero.app",
+  "appName": "이웃집 히어로",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1800,
+      "backgroundColor": "#EAF5EF",
+      "showSpinner": false
+    },
+    "Geolocation": {
+      "permissions": [
+        "location"
+      ]
+    }
+  }
+}
