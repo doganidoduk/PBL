@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">이웃집 히어로</string>
+    <string name="title_activity_main">이웃집 히어로</string>
+    <string name="package_name">kr.neighborhero.app</string>
+    <string name="custom_url_scheme">kr.neighborhero.app</string>
+</resources>
